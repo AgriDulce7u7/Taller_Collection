@@ -11,7 +11,7 @@ public class IndiceInvertido {
         indice = new HashMap<>();
     }
 
-    // Agregar ocurrencia: palabra en una página
+    // Agregar ocurrencia palabra en una página
     public void agregar(String palabra, int pagina) {
         indice.putIfAbsent(palabra, new TreeSet<>());
         indice.get(palabra).add(pagina);

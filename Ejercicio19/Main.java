@@ -4,7 +4,7 @@ public class Main {
     public static void main(String[] args) {
         IndiceInvertido indice = new IndiceInvertido();
 
-        // Agregamos palabras en diferentes páginas
+        // Agregamos palabras en distinta páginas
         indice.agregar("java", 1);
         indice.agregar("java", 5);
         indice.agregar("java", 2);

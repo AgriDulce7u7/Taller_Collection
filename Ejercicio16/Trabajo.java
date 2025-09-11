@@ -4,7 +4,7 @@ public class Trabajo {
     private static long contadorGlobal = 0; // Para marcar el orden de llegada
 
     private final String nombre;
-    private final int tamano;  // en páginas
+    private final int tamano;  // tamaño de páginas
     private final long ordenLlegada;
 
     public Trabajo(String nombre, int tamano) {

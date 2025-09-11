@@ -12,7 +12,7 @@ public class Main {
         peaje.agregarTramo(2000, new BigDecimal("20000")); // 2000–2999
         peaje.agregarTramo(3000, new BigDecimal("35000")); // 3000 en adelante
 
-        // Mostrar tabla de tarifas
+        // Mostrar tabla de precios
         peaje.mostrarTarifas();
 
         // Consultar tarifas para distintos vehículos

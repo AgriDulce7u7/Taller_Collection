@@ -11,7 +11,7 @@ public class Peaje {
         tarifas = new TreeMap<>();
     }
 
-    // Agregar tramo: peso mínimo → tarifa
+    // Agregar tramo: peso mínimo a la tarifa
     public void agregarTramo(int pesoMinimo, BigDecimal tarifa) {
         tarifas.put(pesoMinimo, tarifa);
     }

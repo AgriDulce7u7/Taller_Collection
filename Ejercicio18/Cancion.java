@@ -2,7 +2,7 @@ package Ejercicio18;
 
 public class Cancion {
     private String titulo;
-    private String artista;
+    private String artista; //
 
     public Cancion(String titulo, String artista) {
         this.titulo = titulo;

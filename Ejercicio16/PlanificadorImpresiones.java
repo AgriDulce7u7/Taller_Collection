@@ -19,7 +19,7 @@ public class PlanificadorImpresiones {
         cola.add(new Trabajo("Factura 2", 3));
         cola.add(new Trabajo("Presentación", 20));
 
-        // Simular atención en orden óptimo
+        // Simular atención
         System.out.println("=== Plan de impresión ===");
         while (!cola.isEmpty()) {
             Trabajo t = cola.poll(); // obtiene y elimina el de mayor prioridad

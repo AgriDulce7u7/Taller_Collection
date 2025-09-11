@@ -13,7 +13,7 @@ public class ListaReproduccion {
         cursor = canciones.listIterator();
     }
 
-    // Agregar canción al final
+    // Agregar canción en el final
     public void agregarCancion(Cancion c) {
         canciones.add(c);
         if (actual == null) {
@@ -22,7 +22,7 @@ public class ListaReproduccion {
         }
     }
 
-    // Avanzar a la siguiente canción
+    // Avanzar a la siguiente
     public void siguiente() {
         if (cursor.hasNext()) {
             actual = cursor.next();

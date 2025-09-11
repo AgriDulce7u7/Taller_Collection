@@ -18,7 +18,7 @@ public class ProcesadorLotes {
         // Otro lote normal al final
         cola.addLast(new Lote("Lote 4"));
 
-        // Mostrar orden de ejecución real
+        // Mostrar orden de ejecución a tiempo real
         System.out.println("=== Orden de ejecución ===");
         while (!cola.isEmpty()) {
             Lote lote = cola.pollFirst(); // obtiene y elimina del frente
